@@ -24,4 +24,3 @@ jobs:
         with:
           name: NeerThuli-APK
           path: app/build/outputs/apk/debug/*.apk
-concurrency: 
