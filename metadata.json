@@ -1,0 +1,6 @@
+{
+  "name": "நீர் துளி",
+  "description": "தினசரி தண்ணீர் அளவைக் கண்காணித்து நேரக்கணிப்பான் எச்சரிக்கை மூலம் நினைவூட்டும் தமிழ் செயலி.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

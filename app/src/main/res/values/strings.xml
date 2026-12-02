@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">நீர் துளி</string>
+    <string name="app_subtitle">தினசரி தண்ணீர் நினைவூட்டி</string>
+    <string name="hero_banner_desc">நீர் அலைகள் பின்னணி படம்</string>
+
+    <!-- Hydration Progress -->
+    <string name="today_progress_title">இன்றைய நீரேற்றம்</string>
+    <string name="glasses_format">%1$d / %2$d குவளைகள்</string>
+    <string name="ml_format">%1$d / %2$d மி.லி</string>
+    <string name="percent_format">%1$d%%</string>
+    <string name="status_empty">இன்றைய நீரேற்றத்தைத் தொடங்குங்கள்</string>
+    <string name="status_started">நல்ல தொடக்கம்! தொடர்ந்து தண்ணீர் குடியுங்கள்</string>
+    <string name="status_halfway">அருமை! இலக்கை நெருங்கிவிட்டீர்கள்</string>
+    <string name="status_complete">சபாஷ்! இன்றைய தண்ணீர் இலக்கு முடிந்தது!</string>
+
+    <!-- Daily Water Tracker Controls -->
+    <string name="add_water_button">+1 குவளை சேர் (250 மி.லி)</string>
+    <string name="subtract_water_button">1 குறை</string>
+    <string name="goal_button_label">இலக்கு: %1$d</string>
+    <string name="reset_today_button">மீட்டமை</string>
+    <string name="water_added_snackbar">1 குவளை தண்ணீர் சேர்க்கப்பட்டது</string>
+    <string name="water_removed_snackbar">1 குவளை குறைக்கப்பட்டது</string>
+    <string name="water_reset_snackbar">இன்றைய கணக்கு மீட்டமைக்கப்பட்டது</string>
+
+    <!-- Goal Dialog -->
+    <string name="goal_dialog_title">தினசரி தண்ணீர் இலக்கு</string>
+    <string name="goal_dialog_subtitle">ஒரு நாளைக்கு குடிக்க வேண்டிய குவளைகளின் எண்ணிக்கையைத் தேர்ந்தெடுக்கவும் (1 குவளை = 250 மி.லி)</string>
+    <string name="goal_option_format">%1$d குவளைகள் (%2$d மி.லி)</string>
+    <string name="dialog_close">மூடு</string>
+    <string name="dialog_save">சேமி</string>
+
+    <!-- Timer Alert Card -->
+    <string name="timer_section_title">நினைவூட்டல் நேரக்கணிப்பான்</string>
+    <string name="timer_running_badge">இயங்குகிறது</string>
+    <string name="timer_paused_badge">இடைநிறுத்தம்</string>
+    <string name="timer_idle_badge">நிறுத்தப்பட்டது</string>
+    <string name="next_alert_time">அடுத்த எச்சரிக்கை: %1$s</string>
+    <string name="timer_ready_hint">இடைவெளியைத் தேர்ந்து இயக்கவும்</string>
+    <string name="interval_label">நினைவூட்டல் இடைவெளி</string>
+    <string name="interval_minutes_short">%1$d நிமி</string>
+    <string name="interval_custom">தனிப்பயன்</string>
+    <string name="custom_interval_title">தனிப்பயன் நேர இடைவெளி</string>
+    <string name="custom_interval_hint">நிமிடங்களை உள்ளிடவும் (1 – 180)</string>
+    <string name="custom_interval_error">1 முதல் 180 நிமிடங்களுக்குள் உள்ளிடவும்</string>
+    <string name="timer_start_button">நேரக்கணிப்பானை இயக்கு</string>
+    <string name="timer_pause_button">இடைநிறுத்து</string>
+    <string name="timer_resume_button">தொடர்க</string>
+    <string name="timer_stop_button">நிறுத்து</string>
+    <string name="sound_alert_toggle">ஒலி எச்சரிக்கை</string>
+    <string name="vibration_alert_toggle">அதிர்வு எச்சரிக்கை</string>
+    <string name="auto_restart_toggle">தானியங்கி மறுதொடக்கம்</string>
+
+    <!-- Timer Alert Modal & Notifications -->
+    <string name="alert_dialog_title">தண்ணீர் குடிக்கும் நேரம்!</string>
+    <string name="alert_dialog_body">உங்கள் உடல்நலத்திற்காக இப்போது ஒரு குவளை சுத்தமான தண்ணீர் குடியுங்கள்.</string>
+    <string name="alert_action_drink">குடித்துவிட்டேன் (+1 குவளை)</string>
+    <string name="alert_action_dismiss">பின்னர்</string>
+    <string name="notification_channel_name">தண்ணீர் நினைவூட்டல்</string>
+    <string name="notification_channel_desc">தண்ணீர் குடிக்க நினைவூட்டும் நேர எச்சரிக்கைகள்</string>
+    <string name="notification_title">தண்ணீர் குடிக்கும் நேரம்!</string>
+    <string name="notification_body">உங்கள் உடல்நலத்திற்காக ஒரு குவளை தண்ணீர் குடியுங்கள்.</string>
+    <string name="notification_action_add">+1 குவளை சேர்</string>
+    <string name="notification_permission_banner">நேர எச்சரிக்கை அறிவிப்புகளைப் பெற அறிவிப்பு அனுமதியை வழங்கவும்.</string>
+    <string name="notification_permission_grant">அனுமதி</string>
+
+    <!-- Today Log -->
+    <string name="today_log_title">இன்றைய பதிவுகள்</string>
+    <string name="today_log_empty">இன்று இன்னும் தண்ணீர் பதிவு செய்யப்படவில்லை. மேலே உள்ள பொத்தானை அழுத்தித் தொடங்கவும்.</string>
+    <string name="log_item_label">குவளை #%1$d • 250 மி.லி</string>
+</resources>
